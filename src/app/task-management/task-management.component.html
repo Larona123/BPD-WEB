@@ -1,0 +1,109 @@
+
+  <div class="breadcrumb ">Admin › Task Management</div>
+<div class="row mt-2 g-4">
+
+    <!-- High Severity Risks -->
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card custom border-left-danger shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-danger text-uppercase mb-1">
+                             Tasks Analysis</div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800"><h3>Total Tasks: {{ taskCount }}</h3></div>
+    
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-exclamation-triangle fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Risks Assigned to Security Team -->
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card custom border-left-warning shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
+                          In Progress Tasks</div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">2</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-user-shield fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Risks Pending Mitigation -->
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card custom border-left-info shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                           Complete Tasks</div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">2</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-tasks fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+
+</div>
+
+
+<div class="card">
+    <main class="content mat-elevation-z4" style="padding: 20px;">
+
+
+ <p>Risk List</p>
+ <br>
+  
+  <!-- Search Field -->
+<div class="row form-inline">
+  <mat-form-field appearance="outline" class="search-field">
+    <mat-label>Search</mat-label>
+    <input matInput placeholder="Search" />
+    <mat-icon matSuffix>search</mat-icon>
+  </mat-form-field>
+  
+ <mat-form-field appearance="outline" class="filter-field">
+    <mat-label>Filter by Project</mat-label>
+    <mat-select>
+      <mat-option value="high">LMIS</mat-option>
+      
+    </mat-select>
+  </mat-form-field>
+  
+  <mat-form-field appearance="outline" class="filter-field">
+    <mat-label>Filter by Status</mat-label>
+    <mat-select>
+      <mat-option value="high">Open</mat-option>
+      <mat-option value="medium">In-progress</mat-option>
+      <mat-option value="low">Closed</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <button type="button" style="width: 150px;     margin-bottom: 21px;    min-height: 56px;" class="btn btn-success create-btn"  (click)="openCreateTaskDialog()">Create Task</button>
+</div>
+
+ 
+  
+ 
+<!-- Bootstrap Table -->
+
+
+
+  <div class="footer">BITRI © 2025 | All rights reserved.</div>
+</main>
+
+</div>

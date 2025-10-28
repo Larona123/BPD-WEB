@@ -1,0 +1,203 @@
+<div class="layout-container">
+  <nav class="sidebar" [class.active]="isSidebarOpen" [class.collapsed]="isSidebarCollapsed">
+    <div class="sidebar-header">
+      <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdJvl7_ojBxmhsXoA5hPuvg9aSvDroP2Yx1g&s" alt="BDF Logo" class="logo" /> -->
+      <h3 *ngIf="!isSidebarCollapsed">Project<br> Management Portal</h3>
+    </div>
+    <button class="collapse-btn" (click)="toggleSidebarCollapse()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="nav-links">
+       
+       <a [routerLink]="['/projects-dashboard']"  routerLinkActive="active" [title]="isSidebarCollapsed ? 'Dashboard' : ''">
+  🏠
+  <span *ngIf="!isSidebarCollapsed">Dashboard</span>
+</a>
+
+<a [routerLink]="['/profile']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Profile' : ''">
+👤
+  <span *ngIf="!isSidebarCollapsed">Profile</span>
+</a>
+
+<a [routerLink]="['/projects-management']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Project Management' : ''">
+ 📁
+  <span *ngIf="!isSidebarCollapsed">Project Management</span>
+</a>
+
+<a [routerLink]="['/resource-management']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Resource Management' : ''">
+ 🛠️
+  <span *ngIf="!isSidebarCollapsed">Resource Management</span>
+</a>
+
+<!-- <a [routerLink]="['/budget-management']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Budget Management' : ''">
+💰
+  <span *ngIf="!isSidebarCollapsed">Budget Management</span>
+</a> -->
+
+<a [routerLink]="['/task-management']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Task Management' : ''">
+ ✅
+  <span *ngIf="!isSidebarCollapsed">Task Management</span>
+</a>
+
+<a [routerLink]="['/risk-management']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Risk Management' : ''">
+  ⚠️
+  <span *ngIf="!isSidebarCollapsed">Risk Management</span>
+</a>
+
+<a [routerLink]="['/issue-management']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Issue Management' : ''">
+🐞
+  <span *ngIf="!isSidebarCollapsed">Issue Management</span>
+</a>
+
+<a [routerLink]="['/change-log']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Change Log' : ''">
+📝
+  <span *ngIf="!isSidebarCollapsed">Change Log</span>
+</a>
+
+<a [routerLink]="['/resource-calendar']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Resource Calendar' : ''">
+ 📅
+  <span *ngIf="!isSidebarCollapsed">Resource Calendar</span>
+</a>
+
+<a [routerLink]="['/reporting']" routerLinkActive="active" [title]="isSidebarCollapsed ? 'Reporting' : ''">
+📊
+  <span *ngIf="!isSidebarCollapsed">Reporting</span>
+</a>
+
+
+       
+      <!-- <a [routerLink]="['/operations']" routerLinkActive="active" (click)="toggleSection('operations')" [title]="isSidebarCollapsed ? 'Operations' : ''">
+        <i class="fas fa-users-gear"></i>
+        <span *ngIf="!isSidebarCollapsed">Operations</span>
+        <span class="toggle-icon" *ngIf="!isSidebarCollapsed">{{ isSectionExpanded('operations') ? '▼' : '▶' }}</span>
+      </a>
+      <div class="submenu" *ngIf="isSectionExpanded('operations') && !isSidebarCollapsed">
+        <a [routerLink]="['/active-missions']" routerLinkActive="active">
+          <i class="fas fa-tasks"></i>
+          <span>Active Missions</span>
+        </a>
+        <a [routerLink]="['/new-mission']" routerLinkActive="active">
+          <i class="fas fa-map-marked-alt"></i>
+          <span>Plan a Mission</span>
+        </a>
+        <a [routerLink]="['/sitereps-frago']" routerLinkActive="active">
+          <i class="fas fa-file-alt"></i>
+          <span>SITREP/FRAGO</span>
+        </a>
+      </div> -->
+     
+     
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <header class="top-header">
+      <div class="header-search">
+        <input type="search" placeholder="Search..." />
+      </div>
+      <div class="header-actions">
+        
+        <div class="notifications" (click)="toggleNotifications()">
+          <i class="fas fa-bell"></i>
+          <span class="badge">3</span>
+          <div class="notification-dropdown" *ngIf="showNotifications">
+            <div class="notification-header">
+              <h4>Notifications</h4>
+              <button class="clear-all">Clear All</button>
+            </div>
+            <!-- <div class="notification-list">
+              <div class="notification-item">
+                <i class="fas fa-radar"></i>
+                <div class="notification-content">
+                  <p>New enemy movement detected in Sector 7</p>
+                  <span class="time">5 min ago</span>
+                </div>
+                <button class="action-btn">View</button>
+              </div>
+              <div class="notification-item">
+                <i class="fas fa-plane"></i>
+                <div class="notification-content">
+                  <p>Mission Alpha-1 requires immediate air support</p>
+                  <span class="time">15 min ago</span>
+                </div>
+                <button class="action-btn">Respond</button>
+              </div>
+              <div class="notification-item">
+                <i class="fas fa-users-gear"></i>
+                <div class="notification-content">
+                  <p>Battle Rhythm Briefing in 30 minutes</p>
+                  <span class="time">20 min ago</span>
+                </div>
+                <button class="action-btn">Join</button>
+              </div>
+              <div class="notification-item">
+                <i class="fas fa-map-location-dot"></i>
+                <div class="notification-content">
+                  <p>Intelligence update available for Sector 3</p>
+                  <span class="time">1 hour ago</span>
+                </div>
+                <button class="action-btn">Review</button>
+              </div>
+              <div class="notification-item">
+                <i class="fas fa-helicopter"></i>
+                <div class="notification-content">
+                  <p>Helicopter squadron ready for deployment</p>
+                  <span class="time">2 hours ago</span>
+                </div>
+                <button class="action-btn">Deploy</button>
+              </div>
+            </div> -->
+          </div>
+        </div>
+        <div class="user-profile" (click)="toggleUserMenu()">
+          <img src="https://thumbs.dreamstime.com/b/user-sign-icon-person-symbol-human-avatar-rich-man-84519083.jpg" alt="" class="avatar" />
+          <span> Simisani Takobana</span>
+          <i class="fas fa-caret-down"></i>
+          <div class="user-dropdown" *ngIf="showUserMenu">
+            <a href="#"><i class="fas fa-user"></i> My Profile</a>
+            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+            <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="content-area">
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+
+  <button class="menu-toggle" (click)="toggleSidebar()">
+    <i class="fas" [class.fa-bars]="!isSidebarOpen" [class.fa-times]="isSidebarOpen"></i>
+  </button>
+</div>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h2 {
+  background-color: #003366;
+  color: white;
+  padding: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+th {
+  background-color: #003366;
+  color: #fff;
+}
+.section-title {
+  margin-top: 30px;
+  color: #003366;
+  border-bottom: 2px solid #003366;
+}
+</style>

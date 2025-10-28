@@ -1,0 +1,143 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #f4f6f8;
+}
+
+.logo {
+  width: 180px;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.login-form {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  width: 100%;
+  max-width: 350px;
+  margin-bottom: 2rem;
+}
+
+.login-form h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #1a3a2a;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #bdbdbd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 0.7rem;
+  background: #1a7f3c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #145c2a;
+}
+
+.aac-description {
+  background: #e8f5e9;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  max-width: 600px;
+  color: #1a3a2a;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.aac-description h3 {
+  margin-top: 0;
+  color: #1a7f3c;
+}
+
+.border-left-primary {
+    border-left: .25rem solid #4e73df!important
+}
+
+.border-bottom-primary {
+    border-bottom: .25rem solid #4e73df!important
+}
+
+.border-left-secondary {
+    border-left: .25rem solid #858796!important
+}
+
+.border-bottom-secondary {
+    border-bottom: .25rem solid #858796!important
+}
+
+.border-left-success {
+    border-left: .25rem solid #1cc88a!important
+}
+
+.border-bottom-success {
+    border-bottom: .25rem solid #1cc88a!important
+}
+
+.border-left-info {
+    border-left: .25rem solid #36b9cc!important
+}
+
+.border-bottom-info {
+    border-bottom: .25rem solid #36b9cc!important
+}
+
+.border-left-warning {
+    border-left: .25rem solid #f6c23e!important
+}
+
+.border-bottom-warning {
+    border-bottom: .25rem solid #f6c23e!important
+}
+
+.border-left-danger {
+    border-left: .25rem solid #e74a3b!important
+}
+
+.border-bottom-danger {
+    border-bottom: .25rem solid #e74a3b!important
+}
+
+.border-left-light {
+    border-left: .25rem solid #f8f9fc!important
+}
+
+.border-bottom-light {
+    border-bottom: .25rem solid #f8f9fc!important
+}
+
+.border-left-dark {
+    border-left: .25rem solid #5a5c69!important
+}
+
+.border-bottom-dark {
+    border-bottom: .25rem solid #5a5c69!important
+}

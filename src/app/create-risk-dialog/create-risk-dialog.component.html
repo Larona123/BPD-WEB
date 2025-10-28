@@ -1,0 +1,41 @@
+<h2 mat-dialog-title>Create New Risk</h2>
+<div class="container">
+<form [formGroup]="riskForm"   (ngSubmit)="onSubmit()" mat-dialog-content>
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Description</mat-label>
+    <input matInput formControlName="description" />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Severity</mat-label>
+    <mat-select formControlName="severity">
+      <mat-option *ngFor="let s of severities" [value]="s">{{ s }}</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Owner</mat-label>
+    <mat-select formControlName="owner">
+      <mat-option *ngFor="let o of owners" [value]="o">{{ o }}</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Project</mat-label>
+    <mat-select formControlName="project">
+      <mat-option *ngFor="let p of projects" [value]="p.id">{{ p.name }}</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Mitigation Plan</mat-label>
+    <textarea matInput formControlName="mitigationPlan"></textarea>
+  </mat-form-field>
+
+  <div class="d-flex justify-content-end gap-2">
+  <button type="button" class="btn btn-outline-danger" (click)="onCancel()">Cancel</button>
+  <button type="submit" class="btn btn-primary" [disabled]="riskForm.invalid">Save</button>
+</div>
+</form>
+
+</div>
